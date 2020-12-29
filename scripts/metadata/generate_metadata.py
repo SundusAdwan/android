@@ -10,6 +10,8 @@ import os
 import shutil
 from xml.etree import ElementTree
 
+import utils.transport
+import utils.session
 XML_PATH = '../../src/main/res'
 METADATA_PATH = '../../src/generic/fastlane/metadata/android/'
 METADATA_DEV_PATH = '../../src/versionDev/fastlane/metadata/android/'
